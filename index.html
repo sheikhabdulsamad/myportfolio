@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samad Sheikh | Premium Portfolio</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">Samad Sheikh</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <!-- <li><a href="#projects">Projects</a></li> -->
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="hero-content">
+            <p style="text-transform: uppercase; letter-spacing: 4px; color: var(--text-dim);">Creative Developer</p>
+            <h1>Samad<br>Sheikh</h1>
+            <p style="color: var(--text-dim); max-width: 500px;">Crafting digital narratives through minimalist design and robust code. Focused on high-impact user experiences.</p>
+        </div>
+        <div class="hero-image">
+            <img src="./my pic.jpg" alt="Loading">
+        </div>
+    </section>
+
+    <section id="about">
+        <h1>About Me</h1>
+        <p style="font-size: 1.5rem; max-width: 900px;">
+            HI, I am becoming a Full Stack Web Developer.With a passion for building the digital future.I have a unique edge: I design the vision and I write the code to bring it to life. 
+        </p> <br>
+        <p style="font-size: 1.5rem; max-width: 900px;">
+            My approach is simple—I focus on creating neat, clean, and high-performance websites that provide a seamless user experience. I take pride in my efficiency, delivering polished digital solutions with speed without compromising on quality.
+        </p> <br>
+        <h2>Technical Toolkit :</h2>
+        <ul>
+            <li style="font-size: 1.5rem; max-width: 900px;">Core Skills: HTML5, CSS3, and JavaScript (ES6+).</li>
+            <li style="font-size: 1.5rem; max-width: 900px;">Tools: VS Code is my second home, where I transform ideas into functional reality.</li>
+            <li style="font-size: 1.5rem; max-width: 900px;">Focus: Clean architecture and intuitive UI/UX design.</li>
+        </ul> <br> <br>
+        <h2>My Philosophy :</h2> 
+        <p style="font-size: 1.5rem; max-width: 900px;">My ultimate goal is to evolve into a world-class Software Engineer. I am a lifelong learner, constantly exploring new computer science languages to stay ahead of the curve. When I’m not coding or designing, you’ll find me staying active through exercise—keeping my mind sharp and my energy high to tackle the next big challenge.</p>
+    </section>
+
+    <section id="education" style="background: var(--glass);">
+        <h1>Education</h1>
+        <div style="border-left: 2px solid #fff; padding-left: 30px;">
+            <div style="margin-bottom: 40px;">
+                <h3>HSC In Computer Science</h3>
+                <p>Govt.Degree Science College | 2026 - present</p>
+            </div>
+            <div>
+                <h3>SSC In Computer Science</h3>
+                <p>Aziz Memorial High School | 2021 - 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h1>Technical Arsenal</h1>
+        <div class="skills-grid">
+            <div class="skill-item">HTML5</div>
+            <div class="skill-item">CSS3</div>
+            <div class="skill-item">JAVASCRIPT</div>
+            <div class="skill-item">BOOTSTRAP</div>
+            <div class="skill-item">GIT</div>
+            <div class="skill-item">GIT-HUB</div>
+            <div class="skill-item">VS CODE</div>
+        </div>
+    </section>
+
+    <!-- <section id="projects">
+        <h2>Selected Works</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop" alt="Project 1">
+                <div class="project-info">
+                    <h3>Aura E-Commerce</h3>
+                    <p>Luxury lifestyle platform with headless architecture.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop" alt="Project 2">
+                <div class="project-info">
+                    <h3>DataViz Pro</h3>
+                    <p>Real-time analytics dashboard for SaaS companies.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000&auto=format&fit=crop" alt="Project 3">
+                <div class="project-info">
+                    <h3>Zenith App</h3>
+                    <p>AI-driven task management for creative teams.</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section id="contact">
+        <div class="contact-card">
+            <h2>Let's Collaborate</h2>
+            <form onsubmit="event.preventDefault(); alert('Message sent to Samad!');">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <textarea rows="5" placeholder="Your Project Vision..." required></textarea>
+                <button class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <button onclick="scrollToTop()" id="scrollTopBtn">↑</button>
+
+    <script>
+        const btn = document.getElementById("scrollTopBtn");
+        const nav = document.getElementById("navbar");
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                btn.style.display = "block";
+                nav.style.top = "10px";
+                nav.style.background = "rgba(10, 10, 10, 0.95)";
+            } else {
+                btn.style.display = "none";
+                nav.style.top = "20px";
+                nav.style.background = "rgba(10, 10, 10, 0.8)";
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+    </script>
+</body>
+</html>
